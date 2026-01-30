@@ -1,74 +1,70 @@
-# TextUtils
+# Getting Started with Create React App
 
-A React-based text utility app for analyzing, transforming, and practicing typing. Word count, character count, case conversion, and an advanced typing speed helper with timed and copy-typing tests.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Features
+## Available Scripts
 
-### Text analysis & transformation
-- **Word count** and **character count** with live summary
-- **Estimated read time** (minutes)
-- **Convert to uppercase** / **lowercase**
-- **Clear text** and **copy to clipboard**
-- **Remove extra spaces**
-- **Live preview** of your text
+In the project directory, you can run:
 
-### Typing speed helper
-- **Free practice** — Type anything and see live WPM (words per minute) and CPM (characters per minute).
-- **Timed tests** — 30 seconds, 1 minute, or 2 minutes. Countdown timer; when time ends you get final WPM and characters typed.
-- **Copy-typing test** — Type from a sample prompt; see **accuracy** (correct characters) and **net WPM**. Choose from 3 built-in prompts (pangrams, programming, typography).
+### `npm start`
 
-### UI
-- Light/dark mode toggle
-- Card-style layout with gradients and modern buttons
-- Responsive summary cards and typing helper panel
-- About page with accordion FAQ
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-## Tech stack
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-- React 18
-- React Router 6
-- Bootstrap 5 (CDN)
-- Custom CSS (gradients, cards, typing helper styles)
+### `npm test`
 
-## Getting started
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### Prerequisites
-- Node.js and npm (or yarn)
+### `npm run build`
 
-### Install and run
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-```bash
-npm install
-npm start
-```
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-Open [http://localhost:3000](http://localhost:3000). The app will reload on changes.
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### Other scripts
+### `npm run eject`
 
-| Command | Description |
-|--------|-------------|
-| `npm test` | Run tests in watch mode |
-| `npm run build` | Production build (output in `build/`) |
-| `npm run deploy` | Build and deploy to GitHub Pages (via `gh-pages`) |
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-## Project structure
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-```
-src/
-├── App.js           # Router, theme, routes
-├── App.css          # Layout, navbar, cards, typing helper styles
-├── index.js         # Entry point
-├── index.css        # Global styles
-└── components/
-    ├── Navbar.js    # Navigation + dark mode switch
-    ├── TextForm.js  # Main editor, text tools, typing speed helper
-    ├── About.js     # About / FAQ accordion
-    └── Alert.js     # Toast-style alerts
-```
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-## License
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-Private / use as you like.
-# textutils
-# textutils
+## Learn More
+
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+
+To learn React, check out the [React documentation](https://reactjs.org/).
+
+### Code Splitting
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+
+### Analyzing the Bundle Size
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+
+### Making a Progressive Web App
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
